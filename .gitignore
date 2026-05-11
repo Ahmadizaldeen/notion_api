@@ -1,2 +1,4 @@
 frontend/.gitignore
 all.txt
+frontend/src/mapNotionPage.js
+server/server_modules.md
