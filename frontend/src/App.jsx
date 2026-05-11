@@ -5,11 +5,14 @@ function App() {
   const [pages, setPages] = useState([]);
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("All");
+  const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     fetchPages()
     .then(setPages)
-    .catch(console.error);
+    .catch(err => setError(err.message))
+    .finally(() => setLoading(false));
   }, []);
 
   const colorMap = {
@@ -19,6 +22,9 @@ function App() {
     yellow: "#f59e0b",
     gray: "#6b7280"
   };
+
+  if (loading) return <p>Lädt...</p>;
+  if (error) return <p>Fehler: {error}</p>;
 
   const tasks = pages
     .map((page) => {
