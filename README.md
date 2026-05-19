@@ -2,7 +2,7 @@
 
 Ein Fullstack-Projekt, das die **Notion API** nutzt, um Tasks aus einer Notion-Datenbank abzurufen und in einem React-Frontend anzuzeigen.
 
-> 🎯 Dieses Projekt wurde als erstes API-Projekt erstellt, um den Datenfluss zwischen Frontend, Backend und einer externen API (Notion) zu verstehen und zu dokumentieren.
+> 🎯 Dieses Projekt wurde als API-Projekt erstellt, um den Datenfluss zwischen Frontend, Backend und einer externen API (Notion) zu verstehen und zu dokumentieren.
 
 ---
 
