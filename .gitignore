@@ -2,3 +2,7 @@ frontend/.gitignore
 all.txt
 frontend/src/mapNotionPage.js
 server/server_modules.md
+frontend/src/object.json
+plan.md
+test.js
+r.md
